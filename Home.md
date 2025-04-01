@@ -2,28 +2,16 @@
 > Your all in one calendar application (we can change this)
 ### Purpose: Provide a high-level overview of the project, including its goals and objectives
 ## What is SyncSphere?
-#### SyncSphere is a ... ... ... .
-### Goals
-- l
-- l
-- l
-- l
-### Objectives
-- l
-- l
-- l
-- l
-## Breif Description of App
+#### SyncSphere is an all in one, calendar syncing application. Multiple calendar and scheduling apps exist over an ecosystem of different accounts, sites, and services. SyncSphere's goal is to provide users with an synced calendar and task management experience. We strive to combine this ecosystem of split services into a combined application, a homepage for our users to be able to access everything they need without the hassle of needing to switch tabs and login and out of multiple providers. 
+
+## Brief Description of App
 
 ## Primary features
 ### Calendar
-<Image here>
 #### The calendar is our primary page for our app, this is the basis of what we want users to see. This is where users can navigate through the coming and previous months, and access the create new task/event page, as well as be able to view all of their synced events on this page. 
 ### Add Event
-<Image here>
 #### This is our add event feature, it allows you to add an event to calendar. 
 ### View event
-<Image here>
 #### In order to be able to know more information about an event, we have functionality to expand an event and see more information about it if a description for the event is provided. 
 ## Tech Stack
 ### Flutterflow

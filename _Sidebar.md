@@ -5,4 +5,4 @@
 - [Database Schema](https://github.com/SamZhong2/SyncSphere/wiki/Database-Schema)
 - [Metrics](https://github.com/SamZhong2/SyncSphere/wiki/Metrics)
 - [API Documentation](https://github.com/SamZhong2/SyncSphere/wiki/API-Documentation)
-- [Backend Services](https://github.com/SamZhong2/SyncSphere/wiki/Architecture)
+- [Backend Services](https://github.com/SamZhong2/SyncSphere/wiki/Backend-Services)

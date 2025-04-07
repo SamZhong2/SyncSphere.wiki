@@ -18,9 +18,13 @@
 ### display_name
 #### Display name, stored as a string is the name that a user will show up as on our app. This field is entered by the user upon account creation and is stored to be used for future reference on the app.
 ### photo_url
+#### Photo URL is the users profile picture they would like to have displayed on the app. The image URL is stored as an image path in our database. 
 ### uid
+#### This is the users ID that is stored upon account creation, this field is stored as a string from our users. 
 ### created_time
+#### This is our created time field that will record when the account is created, this is stored in Date Time format.
 ### phone_number
+#### This is the phone number field, this is recorded and inputted by the user upon account creation. This field is stored as a string since it may contain extensions or dashes. 
 
 ## JSON Schema. 305Soft standard JSON schema
 ```

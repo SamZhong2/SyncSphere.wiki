@@ -9,10 +9,10 @@
 |---------------|------------|-------------|
 | email         | String     | - Users email|
 | display_name  | String     | - Users desired display name on app | 
-| photo_url     | Image Path |             |
-| uid           | String     |             |
-| created_time  | DateTime   |             |
-| phone_number  | String     |             |
+| photo_url     | Image Path | - Users profile picture that they upload | 
+| uid           | String     | - Users id number that is assigned upon account creation
+| created_time  | DateTime   | - Data/time upon account creation | 
+| phone_number  | String     | - Phone number entered by user |
 ## Fields and Data Types 
 #### Details of the fields within each document, including data types and any relationships between collections.
 

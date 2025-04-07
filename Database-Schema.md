@@ -8,7 +8,7 @@
 | Field Name    | Data Type  | Description |
 |---------------|------------|-------------|
 | email         | String     | - Users email|
-| display_name  | String     |             |
+| display_name  | String     | - Users desired display name on app | 
 | photo_url     | Image Path |             |
 | uid           | String     |             |
 | created_time  | DateTime   |             |

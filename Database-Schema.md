@@ -2,7 +2,6 @@
 #### Detail the structure of the Firestore database used in the app
 ## Database Diagram
 ![Current database schema](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/database_scema1.png)
-#### Visual representation of the collections and documents
 ## Collections and Documents 
 ### Users
 | Field Name    | Data Type  | Description |
@@ -14,6 +13,42 @@
 | created_time  | DateTime   | - Data/time upon account creation | 
 | phone_number  | String     | - Phone number entered by user |
 ## Fields and Data Types 
-#### Details of the fields within each document, including data types and any relationships between collections.
+### email
+#### Our email field is stored as a string that is entered by the user on account creation. We also use this field for the user login after an account has been created.
+### display_name
+#### Display name, stored as a string is the name that a user will show up as on our app. This field is entered by the user upon account creation and is stored to be used for future reference on the app.
+### photo_url
+### uid
+### created_time
+### phone_number
 
 ## JSON Schema. 305Soft standard JSON schema
+```
+{
+  "type": "object",
+  "title": "users",
+  "required": ["email"],
+  "properties": {
+    "email": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string",
+      "format": "uri-reference"
+    },
+    "uid": {
+      "type": "string"
+    },
+    "created_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "phone_number": {
+      "type": "string"
+    }
+  }
+}
+```

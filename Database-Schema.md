@@ -7,7 +7,7 @@
 ### Users
 | Field Name    | Data Type  | Description |
 |---------------|------------|-------------|
-| email         | String     |             |
+| email         | String     | - Users email|
 | display_name  | String     |             |
 | photo_url     | Image Path |             |
 | uid           | String     |             |

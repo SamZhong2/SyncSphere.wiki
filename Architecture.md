@@ -5,7 +5,9 @@
 <p>SyncSphere is built with a modern architecture that combines powerful frontend capabilities with a scalable cloud backend. Our system architecture is designed to efficiently synchronize tasks and events across multiple platforms, providing users with a seamless experience for managing their schedules.</p>
 <p>The application leverages Google's API for account integration, Firebase for backend services, and FlutterFlow for frontend development. This combination allows for rapid development, cross-platform compatibility, and reliable data synchronization. The architecture emphasizes security, performance, and extensibility to ensure the application can evolve with user needs.</p>
 <h2>Architecture Diagram</h2>
-<p>[Architecture diagram to be added]</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamZhong2/SyncSphere/main/docs/images/arch.png" alt="architecture diagram" width="700">
+</p>
 <h2>Frontend Architecture</h2>
 <h3>FlutterFlow Development Framework</h3>
 <p>SyncSphere's frontend is built using FlutterFlow, a visual development platform that accelerates the creation of high-quality, responsive user interfaces. FlutterFlow enables us to design and implement complex UI components with minimal manual coding while maintaining full customization capabilities when needed.</p>

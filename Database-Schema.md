@@ -1,5 +1,9 @@
 ## Purpose: 
-#### Detail the structure of the Firestore database used in the app
+SyncSphere utilizes Firebase Firestore as its primary database solution to support the application's core functionality. The database structure is designed to efficiently store and manage user profiles and their associated calendar information. Our Firestore implementation follows a document-oriented NoSQL approach that provides the flexibility and scalability required for a cross-platform synchronization application.
+
+The database architecture centers around a User collection that stores essential user profile data including authentication information, personal details, and preferences. This structure enables rapid user authentication, personalized experiences, and secure data management across the application. Each user document contains standardized fields such as email, display name, and unique identifiers that form the foundation of our data model.
+
+The database schema is intentionally designed to support future expansion of the application's capabilities while maintaining efficient query performance. All user-related documents follow a strict schema validation process to ensure data integrity throughout the application lifecycle.
 ## Database Diagram
 ![Current database schema](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/database_scema1.png)
 ## Collections and Documents 

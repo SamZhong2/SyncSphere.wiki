@@ -1,3 +1,5 @@
+- Firebase, cloud functions, google API for task syncing, claude API for AI notifications
+
 ### Purpose: Detail the configuration and usage of various services integrated into the app.
 
 ### Authentication. Configuration and usage of Authentication, including the authentication method(s) used (e.g. email/password, Google, Facebook, etc) any custom rules or integrations

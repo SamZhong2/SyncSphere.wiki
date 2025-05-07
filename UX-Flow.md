@@ -16,12 +16,14 @@
 
 ## Wireframes: Visual sketches of each app screen.
 ### Login
+![](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/loginpage.png)
 ### Onboarding_Info
+![](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/onboarding.png)
 ### Onboarding_Emails
-### PageLinking
+![](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/syncpage.png)
 ### HomePage
+![](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/homepage.png)
 ### Chatbot
+![](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/AIpage.png)
 ## App Screen Flow:
-### TEMPORARY
-![App screen flow 1](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/AA1.png)
-![App screen flow 2](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/AA2.png)
+![](https://github.com/SamZhong2/SyncSphere/blob/main/docs/images/Screenshot%202025-05-07%20090229.png)
